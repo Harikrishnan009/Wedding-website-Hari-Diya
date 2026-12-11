@@ -1,4 +1,4 @@
-document.addEventListener("DOMContentLoaded", () => {
+﻿document.addEventListener("DOMContentLoaded", () => {
 
     // ==========================================
     // 1. INTRO LOADER — WEDDING RINGS → INFINITY + BEAUTIFUL SNOWFALL
@@ -317,244 +317,44 @@ document.addEventListener("DOMContentLoaded", () => {
     // ==========================================
     const galleryData = [
         {
-            index: 0,
             src: "assets/preweddingphotos/DSC03717.webp",
-            title: "Living With You Is Pure Bliss",
-            tamil: "Forever Beside You, My Greatest Joy",
-            subtitle: "Traditional Attire & Radiant Smiles",
-            desc: "Wrapped in the timeless grace of our traditional attire, sharing genuine laughter and boundless warmth beside the vintage wooden window.",
-            date: "Our 11:11 Wish",
-            category: "heritage",
-            categoryLabel: "Heritage & Grace",
-            hearts: 142
+            title: "Living With You Is Forever",
+            desc: "In every quiet glance and unspoken promise, we found a home that will outlast time itself.",
+            hearts: 124,
+            liked: false,
+            category: "heritage"
         },
         {
-            index: 1,
-            src: "assets/preweddingphotos/DSC03146.webp",
-            title: "Hand in Hand Through Greenery",
-            tamil: "",
-            subtitle: "Tender Glances & Sacred Promises",
-            desc: "Draped in silk and linen amidst rolling hillside trees, holding hands and sharing a quiet gaze that speaks of forever.",
-            date: "Tender Harmony",
-            category: "nature",
-            categoryLabel: "Nature & Shores",
-            hearts: 98
-        },
-        {
-            index: 2,
-            src: "assets/preweddingphotos/DSC03623.webp",
-            title: "A Gentle Touch of Forever",
-            tamil: "",
-            subtitle: "Heritage Veranda & Quiet Affection",
-            desc: "Amidst the rustic heritage pillars, Hari gently arranges Diya's hair as she beams with quiet happiness and grace.",
-            date: "Gentle Affection",
-            category: "heritage",
-            categoryLabel: "Heritage & Grace",
-            hearts: 115
-        },
-        {
-            index: 3,
             src: "assets/preweddingphotos/DSC03339.webp",
             title: "The Softness of Your Gaze",
-            tamil: "",
-            subtitle: "Terracotta Eaves & Intimate Devotion",
-            desc: "Standing beneath the sun-drenched terracotta eaves, where a gentle touch on the cheek and an affectionate glance say everything.",
-            date: "Sacred Stillness",
-            category: "heritage",
-            categoryLabel: "Heritage & Grace",
-            hearts: 136
+            desc: "Wrapped in timeless traditions and warm smiles, every frame feels like a cherished memory.",
+            hearts: 108,
+            liked: false,
+            category: "heritage"
         },
         {
-            index: 4,
-            src: "assets/preweddingphotos/DSC03228.webp",
-            title: "Boundless Laughter in Your Arms",
-            tamil: "",
-            subtitle: "Unfiltered Joy & Warm Hugs",
-            desc: "Wrapped in an embrace with arms linked and hearts open, bursting into the purest laughter that defines our bond.",
-            date: "Pure Joy",
-            category: "candid",
-            categoryLabel: "Candid & Romance",
-            hearts: 88
-        },
-        {
-            index: 5,
-            src: "assets/preweddingphotos/DSC03863(1).webp",
-            title: "Whispers Above the Misty Lake",
-            tamil: "",
-            subtitle: "Cliffside Picnic & Scenic Embrace",
-            desc: "Looking out over mist-kissed waters and rolling hills, embraced in white linen and warm serenity beside our lakeside picnic.",
-            date: "Scenic Serenade",
-            category: "nature",
-            categoryLabel: "Nature & Shores",
-            hearts: 104
-        },
-        {
-            index: 6,
             src: "assets/preweddingphotos/DSC03871.webp",
-            title: "Calm Waters and Quiet Love",
-            tamil: "",
-            subtitle: "Lakeside Haven & Shared Peace",
-            desc: "Embraced above the tranquil expanse of the lake, sharing joyful laughter and finding our favorite place in the quiet comfort of each other.",
-            date: "Peaceful Horizons",
-            category: "nature",
-            categoryLabel: "Nature & Shores",
-            hearts: 158
+            title: "Calm Waters and Quiet Promises",
+            desc: "By the still waters, we let the world fade away and listened only to our hearts.",
+            hearts: 112,
+            liked: false,
+            category: "nature"
         },
         {
-            index: 7,
-            src: "assets/preweddingphotos/DSC03704.webp",
-            title: "By the Antique Gate",
-            tamil: "",
-            subtitle: "Traditional Elegance & Shared Smiles",
-            desc: "Standing side-by-side before the historic wooden gates and vintage courtyard, exchanging sweet smiles steeped in heritage.",
-            date: "Heritage Roots",
-            category: "heritage",
-            categoryLabel: "Heritage & Grace",
-            hearts: 82
-        },
-        {
-            index: 8,
-            src: "assets/preweddingphotos/DSC03895.webp",
-            title: "Pages of Our Next Chapter",
-            tamil: "",
-            subtitle: "Romance Novels & Playful Afternoon",
-            desc: "Lying head-to-head on the picnic blanket with our favorite books in hand, sharing quiet giggles and effortless joy.",
-            date: "Storybook Romance",
-            category: "candid",
-            categoryLabel: "Candid & Romance",
-            hearts: 89
-        },
-        {
-            index: 9,
-            src: "assets/preweddingphotos/DSC03952.webp",
-            title: "Sparks in the Twilight",
-            tamil: "",
-            subtitle: "Glowing Sparklers & Evening Laughter",
-            desc: "Holding bright sparklers against the dusk-lit sky, illuminating the hillside with crackling sparks and joyous laughter.",
-            date: "Golden Sparks",
-            category: "candid",
-            categoryLabel: "Candid & Romance",
-            hearts: 129
-        },
-        {
-            index: 10,
-            src: "assets/preweddingphotos/DSC03447.webp",
-            title: "Standing by the Vintage Door",
-            tamil: "",
-            subtitle: "Antique Green Doorway & Poised Grace",
-            desc: "Framed by a historic wooden doorway and sun-weathered stone, standing together in calm harmony and timeless poise.",
-            date: "Timeless Poise",
-            category: "heritage",
-            categoryLabel: "Heritage & Grace",
-            hearts: 112
-        },
-        {
-            index: 11,
             src: "assets/preweddingphotos/DSC03455.webp",
             title: "A Gentle Dance of Joy",
-            tamil: "",
-            subtitle: "Graceful Movement & Hand in Hand",
             desc: "With hands joined in a gentle dance step, honoring our traditions with effortless smiles and playful grace.",
-            date: "Graceful Rhythm",
-            category: "heritage",
-            categoryLabel: "Heritage & Grace",
-            hearts: 95
+            hearts: 95,
+            liked: false,
+            category: "heritage"
         },
         {
-            index: 12,
-            src: "assets/preweddingphotos/DSC03171.webp",
-            title: "Walking Down the Heritage Lane",
-            tamil: "",
-            subtitle: "Village Walkway & Beaming Smiles",
-            desc: "Strolling hand-in-hand along the quiet heritage road, exchanging bright smiles that make every step feel like home.",
-            date: "Carefree Steps",
-            category: "heritage",
-            categoryLabel: "Heritage & Grace",
-            hearts: 106
-        },
-        {
-            index: 13,
-            src: "assets/preweddingphotos/DSC03356.webp",
-            title: "A Soft Caress in the Sun",
-            tamil: "",
-            subtitle: "Sunlit Terracotta & Gentle Affection",
-            desc: "Sheltered beneath rustic roof tiles, Hari's gentle touch brings out Diya's radiant, dimpled laugh.",
-            date: "Tender Warmth",
-            category: "heritage",
-            categoryLabel: "Heritage & Grace",
-            hearts: 124
-        },
-        {
-            index: 14,
-            src: "assets/preweddingphotos/DSC03482.webp",
-            title: "Candid Laughter and Deep Devotion",
-            tamil: "",
-            subtitle: "Heritage Wall & Shared Giggles",
-            desc: "A tender hand cupping her cheek, sparking an uncontainable burst of laughter that echoes our everyday friendship.",
-            date: "Candid Smiles",
-            category: "candid",
-            categoryLabel: "Candid & Romance",
-            hearts: 91
-        },
-        {
-            index: 15,
-            src: "assets/preweddingphotos/DSC03618.webp",
-            title: "Forehead to Forehead in Stillness",
-            tamil: "",
-            subtitle: "Porch Veranda & Quiet Devotion",
-            desc: "Resting forehead-to-forehead on the veranda in peaceful serenity, savoring a quiet pause where only the two of us exist.",
-            date: "Quiet Devotion",
-            category: "candid",
-            categoryLabel: "Candid & Romance",
-            hearts: 118
-        },
-        {
-            index: 16,
-            src: "assets/preweddingphotos/DSC03854.webp",
-            title: "Gazing Across the Horizon",
-            tamil: "",
-            subtitle: "Rocky Cliff & Misty Waters",
-            desc: "Standing side-by-side atop the high rock plateau, looking out toward the distant misty peaks and the endless life ahead.",
-            date: "Endless Horizons",
-            category: "nature",
-            categoryLabel: "Nature & Shores",
-            hearts: 103
-        },
-        {
-            index: 17,
-            src: "assets/preweddingphotos/DSC03885.webp",
-            title: "Embraced by the Mountain Breeze",
-            tamil: "",
-            subtitle: "Mountain Breeze & Lakeside Embrace",
-            desc: "Wrapped tightly in each other's embrace as the cool mountain breeze sweeps across the wide, shimmering waters below.",
-            date: "Mountain Solitude",
-            category: "nature",
-            categoryLabel: "Nature & Shores",
-            hearts: 87
-        },
-        {
-            index: 18,
-            src: "assets/preweddingphotos/DSC03918.webp",
-            title: "Laughter on the Picnic Blanket",
-            tamil: "",
-            subtitle: "Warm Embrace & Sweet Whispers",
-            desc: "Cuddled up on the picnic rug with gentle smiles and quiet whispers, wrapped in simple contentment and warmth.",
-            date: "Cozy Romance",
-            category: "candid",
-            categoryLabel: "Candid & Romance",
-            hearts: 96
-        },
-        {
-            index: 19,
-            src: "assets/preweddingphotos/DSC03961.webp",
-            title: "Starlit Sparks and a Kiss",
-            tamil: "",
-            subtitle: "Nightfall Sparklers & Romantic Finale",
-            desc: "Leaning in for a tender kiss beneath the night sky, illuminated by shimmering sparks that celebrate our journey toward forever.",
-            date: "Starlit Forever",
-            category: "candid",
-            categoryLabel: "Candid & Romance",
-            hearts: 165
+            src: "assets/preweddingphotos/custom_lift.webp",
+            title: "Lifted by Love",
+            desc: "Above the quiet waters and misty hills, held close in a moment of pure joy.",
+            hearts: 98,
+            liked: false,
+            category: "western"
         }
     ];
 
