@@ -113,11 +113,11 @@ document.addEventListener("DOMContentLoaded", () => {
 
     const playBackgroundMusic = () => {
         if (!bgMusic) return Promise.resolve();
-        if (bgMusic.currentTime < 20) {
-            bgMusic.currentTime = 20;
-        }
         bgMusic.volume = 0;
         return bgMusic.play().then(() => {
+            if (bgMusic.currentTime < 20) {
+                bgMusic.currentTime = 20;
+            }
             updateUIPlaying();
             const targetVolume = 0.45;
             const fadeInterval = setInterval(() => {
