@@ -113,9 +113,21 @@ document.addEventListener("DOMContentLoaded", () => {
 
     const playBackgroundMusic = () => {
         if (!bgMusic) return Promise.resolve();
-        bgMusic.volume = 0.4;
+        if (bgMusic.currentTime < 20) {
+            bgMusic.currentTime = 20;
+        }
+        bgMusic.volume = 0;
         return bgMusic.play().then(() => {
             updateUIPlaying();
+            const targetVolume = 0.45;
+            const fadeInterval = setInterval(() => {
+                if (bgMusic.paused || bgMusic.volume >= targetVolume) {
+                    if (!bgMusic.paused) bgMusic.volume = targetVolume;
+                    clearInterval(fadeInterval);
+                    return;
+                }
+                bgMusic.volume = Math.min(targetVolume, bgMusic.volume + 0.015);
+            }, 100);
         }).catch(err => {
             console.log("Audio play gesture notice:", err);
             if (musicToggle) musicToggle.classList.add("pulse-hint");
