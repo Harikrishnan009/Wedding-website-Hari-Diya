@@ -1300,7 +1300,6 @@ document.addEventListener("DOMContentLoaded", () => {
     const passModal = document.getElementById("passModal");
     const closePassModalBtn = document.getElementById("closePassModal");
     const downloadPassBtn = document.getElementById("downloadPassBtn");
-    const printPassBtn = document.getElementById("printPassBtn");
     const passGuestName = document.getElementById("passGuestName");
     const passGuestStatus = document.getElementById("passGuestStatus");
     const passGuestCount = document.getElementById("passGuestCount");
@@ -1428,14 +1427,7 @@ document.addEventListener("DOMContentLoaded", () => {
         });
     }
 
-    // Print Pass
-    if (printPassBtn) {
-        printPassBtn.addEventListener("click", () => {
-            window.print();
-        });
-    }
-
-            // Canvas Download Function: Renders Letter as high-res PNG Image
+    // Canvas Download Function: Renders Letter as high-res PNG Image
     if (downloadPassBtn) {
         downloadPassBtn.addEventListener("click", () => {
             if (!currentPassData) return;
