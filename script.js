@@ -350,7 +350,7 @@
         },
         {
             src: "assets/preweddingphotos/custom_lift.webp",
-            title: "Lifted by Love",
+            title: "Lakeside Picnic",
             desc: "Above the quiet waters and misty hills, held close in a moment of pure joy.",
             hearts: 98,
             liked: false,
