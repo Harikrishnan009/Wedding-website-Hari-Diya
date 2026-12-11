@@ -2808,6 +2808,7 @@ a {
     color: var(--color-text-muted);
     line-height: 1.6;
     font-weight: 300;
+    padding-bottom: 5.5rem;
 }
 
 /* ----------------------------------------------------------------
