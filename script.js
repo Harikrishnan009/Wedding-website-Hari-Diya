@@ -3,14 +3,14 @@ document.addEventListener("DOMContentLoaded", () => {
     // ==========================================
     // 1. INTRO LOADER — WEDDING RINGS → INFINITY + BEAUTIFUL SNOWFALL
     // ==========================================
-    const loader         = document.getElementById("intro-loader");
-    const heroContent    = document.querySelector(".hero-content");
-    const gRingLeft      = document.getElementById("g-ring-left");
-    const gRingRight     = document.getElementById("g-ring-right");
+    const loader = document.getElementById("intro-loader");
+    const heroContent = document.querySelector(".hero-content");
+    const gRingLeft = document.getElementById("g-ring-left");
+    const gRingRight = document.getElementById("g-ring-right");
     const gRingRightFront = document.getElementById("g-ring-right-front");
-    const infinityPath   = document.getElementById("infinity-path");
-    const logoWrap       = document.querySelector(".loader-logo-wrap");
-    const snowCanvas     = document.getElementById("snow-canvas");
+    const infinityPath = document.getElementById("infinity-path");
+    const logoWrap = document.querySelector(".loader-logo-wrap");
+    const snowCanvas = document.getElementById("snow-canvas");
 
     // ── Snowfall Canvas Particle Engine ──
     let snowAnimId = null;
@@ -137,9 +137,9 @@ document.addEventListener("DOMContentLoaded", () => {
     // ==========================================
     function setupInvitationGate() {
         const openInvitationBtn = document.getElementById("openInvitationBtn");
-        const infinitySymbol    = document.querySelector(".infinity-symbol");
-        const infinityPath      = document.querySelector(".infinity-path");
-        const wishText          = document.querySelector(".wish-text");
+        const infinitySymbol = document.querySelector(".infinity-symbol");
+        const infinityPath = document.querySelector(".infinity-path");
+        const wishText = document.querySelector(".wish-text");
 
         if (typeof gsap !== "undefined") {
             gsap.set(logoWrap, { opacity: 0, scale: 0.95, y: 15 });
@@ -150,8 +150,8 @@ document.addEventListener("DOMContentLoaded", () => {
 
             const tl = gsap.timeline();
             if (infinitySymbol) tl.to(infinitySymbol, { opacity: 1, scale: 1, duration: 0.7, ease: "power2.out" }, 0);
-            if (infinityPath)   tl.to(infinityPath, { strokeDashoffset: 0, duration: 1.2, ease: "power2.inOut" }, 0);
-            if (wishText)       tl.to(wishText, { opacity: 1, y: 0, scale: 1, duration: 0.7, ease: "power2.out" }, 0.1);
+            if (infinityPath) tl.to(infinityPath, { strokeDashoffset: 0, duration: 1.2, ease: "power2.inOut" }, 0);
+            if (wishText) tl.to(wishText, { opacity: 1, y: 0, scale: 1, duration: 0.7, ease: "power2.out" }, 0.1);
             tl.to(logoWrap, { opacity: 1, scale: 1, y: 0, duration: 0.7, ease: "power2.out" }, 0.2);
             if (openInvitationBtn) tl.to(openInvitationBtn, { opacity: 1, scale: 1, y: 0, duration: 0.7, ease: "back.out(1.5)" }, 0.4);
         } else {
@@ -178,7 +178,7 @@ document.addEventListener("DOMContentLoaded", () => {
                         origin: { y: 0.6 },
                         colors: ['#E5C378', '#C5A059', '#7D8C77', '#803B43', '#FFFFFF']
                     });
-                } catch(e) {}
+                } catch (e) { }
             }
 
             // 3. Luxurious Cinematic Reveal of the website
@@ -289,12 +289,12 @@ document.addEventListener("DOMContentLoaded", () => {
     // ==========================================
     // 3b. STORY FRAME TAP-TO-FRONT (Mobile)
     // ==========================================
-    const frameLeft  = document.getElementById("frameLeft");
+    const frameLeft = document.getElementById("frameLeft");
     const frameRight = document.getElementById("frameRight");
 
     function bringToFront(activeFrame, otherFrame) {
-        activeFrame.style.zIndex  = "5";
-        otherFrame.style.zIndex   = "1";
+        activeFrame.style.zIndex = "5";
+        otherFrame.style.zIndex = "1";
         activeFrame.style.transform = "scale(1.04) rotate(0deg)";
     }
 
@@ -571,7 +571,7 @@ document.addEventListener("DOMContentLoaded", () => {
     function triggerRemoteHeartAnimation(index) {
         if (typeof index === "number" && galleryData[index]) {
             const card = document.querySelector(`.gallery-card[data-index="${index}"]`) ||
-                         document.querySelector(`.film-frame-card[data-index="${index}"]`);
+                document.querySelector(`.film-frame-card[data-index="${index}"]`);
             let inView = false;
             if (card) {
                 const rect = card.getBoundingClientRect();
@@ -612,7 +612,7 @@ document.addEventListener("DOMContentLoaded", () => {
                     handleRemoteLikeData(event.data);
                 }
             };
-        } catch (e) {}
+        } catch (e) { }
     }
 
     function broadcastLiveLike(index, newCount, clientX, clientY) {
@@ -625,7 +625,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
         // 1. Local cross-tab
         if (liveChannel) {
-            try { liveChannel.postMessage(payload); } catch (e) {}
+            try { liveChannel.postMessage(payload); } catch (e) { }
         }
 
         // 2. Real-time Cloud ntfy broadcast
@@ -665,7 +665,7 @@ document.addEventListener("DOMContentLoaded", () => {
                     const parsed = JSON.parse(e.data);
                     const data = parsed.message ? JSON.parse(parsed.message) : parsed;
                     handleRemoteLikeData(data);
-                } catch (err) {}
+                } catch (err) { }
             };
             es.onerror = () => {
                 // Browser natively handles SSE reconnection
@@ -696,9 +696,9 @@ document.addEventListener("DOMContentLoaded", () => {
                                 updateUIHeartCount(data.index, item.hearts, false);
                             }
                         }
-                    } catch (e) {}
+                    } catch (e) { }
                 });
-            }).catch(() => {});
+            }).catch(() => { });
     }
 
     catchUpRecentLikes();
@@ -824,35 +824,35 @@ document.addEventListener("DOMContentLoaded", () => {
                 timestamp: Date.now()
             };
             if (liveChannel) {
-                try { liveChannel.postMessage(payload); } catch (e) {}
+                try { liveChannel.postMessage(payload); } catch (e) { }
             }
             fetch(LIVE_NTFY_TOPIC, {
                 method: "POST",
                 headers: { "Title": "Wedding Love Reaction", "Tags": "heart,sparkles" },
                 body: JSON.stringify(payload)
-            }).catch(() => {});
+            }).catch(() => { });
         });
     }
 
     // ==========================================
     // 3d. LUXURY LIGHTBOX MODAL
     // ==========================================
-    const lightboxModal      = document.getElementById("photoLightboxModal");
-    const lightboxBackdrop   = document.getElementById("lightboxBackdrop");
-    const lightboxCloseBtn   = document.getElementById("lightboxCloseBtn");
-    const lightboxPrevBtn    = document.getElementById("lightboxPrevBtn");
-    const lightboxNextBtn    = document.getElementById("lightboxNextBtn");
-    const lightboxImg        = document.getElementById("lightboxImg");
-    const lightboxBadge      = document.getElementById("lightboxBadge");
-    const lightboxCounter    = document.getElementById("lightboxCounter");
-    const lightboxTamil      = document.getElementById("lightboxTamil");
-    const lightboxTitle      = document.getElementById("lightboxTitle");
-    const lightboxDesc       = document.getElementById("lightboxDesc");
-    const lightboxDate       = document.getElementById("lightboxDate");
-    const lightboxLikeBtn    = document.getElementById("lightboxLikeBtn");
-    const lightboxLikeCount  = document.getElementById("lightboxLikeCount");
-    const lightboxThumbs     = document.getElementById("lightboxThumbs");
-    const lightboxFigure     = document.querySelector(".lightbox-figure");
+    const lightboxModal = document.getElementById("photoLightboxModal");
+    const lightboxBackdrop = document.getElementById("lightboxBackdrop");
+    const lightboxCloseBtn = document.getElementById("lightboxCloseBtn");
+    const lightboxPrevBtn = document.getElementById("lightboxPrevBtn");
+    const lightboxNextBtn = document.getElementById("lightboxNextBtn");
+    const lightboxImg = document.getElementById("lightboxImg");
+    const lightboxBadge = document.getElementById("lightboxBadge");
+    const lightboxCounter = document.getElementById("lightboxCounter");
+    const lightboxTamil = document.getElementById("lightboxTamil");
+    const lightboxTitle = document.getElementById("lightboxTitle");
+    const lightboxDesc = document.getElementById("lightboxDesc");
+    const lightboxDate = document.getElementById("lightboxDate");
+    const lightboxLikeBtn = document.getElementById("lightboxLikeBtn");
+    const lightboxLikeCount = document.getElementById("lightboxLikeCount");
+    const lightboxThumbs = document.getElementById("lightboxThumbs");
+    const lightboxFigure = document.querySelector(".lightbox-figure");
     const lightboxFloatingHeart = document.getElementById("lightboxFloatingHeart");
 
     let currentLightboxIdx = 0;
@@ -883,15 +883,15 @@ document.addEventListener("DOMContentLoaded", () => {
             lightboxImg.onload = () => { lightboxImg.style.opacity = "1"; };
         }
 
-        if (lightboxBadge)    lightboxBadge.textContent    = item.categoryLabel;
-        if (lightboxCounter)  lightboxCounter.textContent  = `${String(currentLightboxIdx + 1).padStart(2, "0")} / ${String(galleryData.length).padStart(2, "0")}`;
+        if (lightboxBadge) lightboxBadge.textContent = item.categoryLabel;
+        if (lightboxCounter) lightboxCounter.textContent = `${String(currentLightboxIdx + 1).padStart(2, "0")} / ${String(galleryData.length).padStart(2, "0")}`;
         if (lightboxTamil) {
             lightboxTamil.textContent = item.tamil || "";
             lightboxTamil.style.display = item.tamil ? "block" : "none";
         }
-        if (lightboxTitle)    lightboxTitle.textContent    = item.title;
-        if (lightboxDesc)     lightboxDesc.textContent     = item.desc;
-        if (lightboxDate)     lightboxDate.textContent     = item.date;
+        if (lightboxTitle) lightboxTitle.textContent = item.title;
+        if (lightboxDesc) lightboxDesc.textContent = item.desc;
+        if (lightboxDate) lightboxDate.textContent = item.date;
 
         if (lightboxLikeBtn && lightboxLikeCount) {
             lightboxLikeCount.textContent = item.hearts;
@@ -1100,6 +1100,17 @@ document.addEventListener("DOMContentLoaded", () => {
     const passModal = document.getElementById("passModal");
     const closePassModalBtn = document.getElementById("closePassModal");
     const downloadPassBtn = document.getElementById("downloadPassBtn");
+    const downloadBothBtn = document.getElementById("downloadBothBtn");
+    const downloadPdfBtn = document.getElementById("downloadPdfBtn");
+
+    if (downloadBothBtn) {
+        downloadBothBtn.addEventListener("click", () => {
+            if (downloadPassBtn) downloadPassBtn.click();
+            if (downloadPdfBtn) {
+                setTimeout(() => downloadPdfBtn.click(), 300);
+            }
+        });
+    }
     const passGuestName = document.getElementById("passGuestName");
     const passGuestStatus = document.getElementById("passGuestStatus");
     const passGuestCount = document.getElementById("passGuestCount");
