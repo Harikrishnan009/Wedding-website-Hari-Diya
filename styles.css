@@ -3438,12 +3438,18 @@ a {
 }
 
 .invitation-pdf-preview {
+    flex-shrink: 0;
     margin-top: 1.25rem;
     width: 100%;
     border-radius: 12px;
     overflow: hidden;
     border: 1px solid rgba(212, 175, 55, 0.35);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
     background: #fff;
+}
+
+.pass-modal-container .letter-card {
+    flex-shrink: 0;
 }
 
 .invitation-pdf-img {
