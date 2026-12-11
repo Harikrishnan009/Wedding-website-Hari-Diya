@@ -1,4 +1,4 @@
-﻿document.addEventListener("DOMContentLoaded", () => {
+document.addEventListener("DOMContentLoaded", () => {
 
     // ==========================================
     // 1. INTRO LOADER — WEDDING RINGS → INFINITY + BEAUTIFUL SNOWFALL
@@ -350,7 +350,7 @@
         },
         {
             src: "assets/preweddingphotos/custom_lift.webp",
-            title: "Lakeside Picnic",
+            title: "Whispered Promises by the Water",
             desc: "Above the quiet waters and misty hills, held close in a moment of pure joy.",
             hearts: 98,
             liked: false,
