@@ -2164,7 +2164,29 @@ a {
     }
 
     .card-wide-finale .card-media-wrapper {
-        aspect-ratio: 16 / 10;
+        aspect-ratio: auto;
+    }
+
+    .editorial-lookbook-grid .card-media-wrapper,
+    .editorial-lookbook-grid .card-image-wrapper,
+    .shoot-card .card-image-wrapper {
+        aspect-ratio: auto;
+        height: auto;
+    }
+
+    .editorial-lookbook-grid .card-media-wrapper img,
+    .editorial-lookbook-grid .card-image-wrapper img,
+    .shoot-card .card-image-wrapper img {
+        width: 100%;
+        height: auto;
+        object-fit: contain;
+    }
+
+    .lightbox-main-img {
+        width: 100%;
+        height: auto;
+        max-height: 60vh;
+        object-fit: contain;
     }
 
     .lightbox-modal {
