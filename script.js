@@ -379,10 +379,10 @@ document.addEventListener("DOMContentLoaded", () => {
 
     // Load persisted likes from localStorage (with fallback to previous storage)
     const savedLikes = JSON.parse(localStorage.getItem("wedding_live_likes_v2") || sessionStorage.getItem("wedding_gallery_likes") || "{}");
-    galleryData.forEach(item => {
-        if (savedLikes[item.index] !== undefined) {
-            item.hearts = Math.max(item.hearts, savedLikes[item.index].count || item.hearts);
-            item.liked = savedLikes[item.index].liked || false;
+    galleryData.forEach((item, idx) => {
+        if (savedLikes[idx] !== undefined) {
+            item.hearts = Math.max(item.hearts, savedLikes[idx].count || item.hearts);
+            item.liked = savedLikes[idx].liked || false;
         }
     });
 
