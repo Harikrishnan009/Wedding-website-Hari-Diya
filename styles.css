@@ -3694,13 +3694,22 @@ body.rsvp-gate-active #rsvp .rsvp-wrapper {
     box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
 }
 
-/* Hide Letter & Invitation section until RSVP is submitted */
-#invitationSection {
+/* Hide letter & invitation previews until RSVP is submitted, but keep Invitation PDF download visible */
+#invitationSection .letter-card,
+#invitationSection .invitation-pdf-preview,
+#inlineDownloadBothBtn,
+#inlineDownloadLetterBtn {
     display: none;
 }
 
-body.rsvp-submitted #invitationSection {
+body.rsvp-submitted #invitationSection .letter-card,
+body.rsvp-submitted #invitationSection .invitation-pdf-preview {
     display: block;
+}
+
+body.rsvp-submitted #inlineDownloadBothBtn,
+body.rsvp-submitted #inlineDownloadLetterBtn {
+    display: inline-flex;
 }
 
 /* Hide RSVP after submission and show inline Letter & Invitation section */
