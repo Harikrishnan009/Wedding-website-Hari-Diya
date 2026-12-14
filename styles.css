@@ -3718,3 +3718,17 @@ body.rsvp-submitted .nav-rsvp-btn {
     background: #141c17;
     color: #fff;
 }
+
+@media (max-width: 768px) {
+    .music-player-widget {
+        flex-direction: column-reverse;
+        align-items: flex-start;
+        gap: 0.35rem;
+    }
+
+    .music-track-select {
+        font-size: 0.7rem;
+        padding: 0.28rem 0.55rem;
+        max-width: 130px;
+    }
+}
