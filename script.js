@@ -77,6 +77,22 @@ document.addEventListener("DOMContentLoaded", () => {
     // AUDIO CONTROLLER (ACCESSIBLE TO INVITATION OPEN & WIDGET)
     // ==========================================
     const bgMusic = document.getElementById("bgMusic");
+    const musicTrackSelect = document.getElementById("musicTrackSelect");
+    let musicStartOffset = 20;
+
+    if (musicTrackSelect && bgMusic) {
+        musicTrackSelect.addEventListener("change", () => {
+            const selectedOpt = musicTrackSelect.options[musicTrackSelect.selectedIndex];
+            const newSrc = musicTrackSelect.value;
+            musicStartOffset = parseInt(selectedOpt.getAttribute("data-start") || "0", 10);
+            const wasPlaying = !bgMusic.paused;
+            bgMusic.src = newSrc;
+            bgMusic.load();
+            if (wasPlaying) {
+                playBackgroundMusic();
+            }
+        });
+    }
     const musicToggle = document.getElementById("musicToggle");
     let isMusicPlaying = false;
 
@@ -115,8 +131,8 @@ document.addEventListener("DOMContentLoaded", () => {
         if (!bgMusic) return Promise.resolve();
         bgMusic.volume = 0;
         return bgMusic.play().then(() => {
-            if (bgMusic.currentTime < 20) {
-                bgMusic.currentTime = 20;
+            if (bgMusic.currentTime < musicStartOffset) {
+                bgMusic.currentTime = musicStartOffset;
             }
             updateUIPlaying();
             const targetVolume = 0.45;

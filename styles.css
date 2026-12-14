@@ -3693,3 +3693,28 @@ body.rsvp-submitted .nav-rsvp-btn {
     overflow: visible;
     margin: 0 auto;
 }
+
+/* Compact Music Track Selector */
+.music-player-widget {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+}
+
+.music-track-select {
+    background: rgba(20, 28, 23, 0.85);
+    color: var(--color-gold);
+    border: 1px solid rgba(212, 175, 55, 0.4);
+    border-radius: 999px;
+    padding: 0.35rem 0.65rem;
+    font-size: 0.75rem;
+    font-family: var(--font-sans);
+    cursor: pointer;
+    outline: none;
+    backdrop-filter: blur(8px);
+}
+
+.music-track-select option {
+    background: #141c17;
+    color: #fff;
+}
