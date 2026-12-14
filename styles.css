@@ -3676,3 +3676,20 @@ body.rsvp-gate-active #rsvp {
     padding-top: 2rem;
     padding-bottom: 2rem;
 }
+
+/* Hide RSVP after submission and show inline Letter & Invitation section */
+body.rsvp-gate-active #invitationSection {
+    display: none !important;
+}
+
+body.rsvp-submitted #rsvp,
+body.rsvp-submitted .nav-rsvp-btn {
+    display: none !important;
+}
+
+.inline-invitation-container {
+    position: relative;
+    max-height: none;
+    overflow: visible;
+    margin: 0 auto;
+}

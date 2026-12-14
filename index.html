@@ -623,12 +623,55 @@
             </div>
         </div>
 
+        <!-- Personalized Letter & Invitation Section (shown after RSVP) -->
+        <section id="invitationSection" class="section-padding bg-alt">
+            <div class="container">
+                <div class="section-header">
+                    <p class="subtitle">Your Personal Keepsake</p>
+                    <h2 class="section-title">Letter &amp; Invitation</h2>
+                    <div class="divider">
+                        <span class="leaf-icon">✿</span>
+                    </div>
+                </div>
+                <div class="pass-modal-container inline-invitation-container">
+                    <div class="letter-card" id="inlineLetterCard">
+                        <div class="letter-content">
+                            <div class="letter-header">
+                                <span class="letter-date">January 24th, 2027</span>
+                            </div>
+                            <h3 class="letter-greeting">Dear <span id="inlineGuestName">Guest</span>,</h3>
+                            <p class="letter-body" id="inlineLetterBody">
+                                We are so incredibly thrilled that you will be joining us to celebrate our wedding reception. Your presence means the world to us, and we can't wait to share this magical evening with you!
+                            </p>
+                            <div class="letter-sign-off">
+                                <p>With all our love,</p>
+                                <h2 class="letter-signatures">Hari &amp; Diya</h2>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="invitation-pdf-preview">
+                        <img src="assets/WeddingInvitation_Hari_Diya_preview.webp" alt="Original Wedding Invitation" class="invitation-pdf-img">
+                    </div>
+
+                    <div class="pass-actions">
+                        <button id="inlineDownloadBothBtn" class="btn btn-gold" type="button">
+                            <span>Download Both (Letter &amp; Invitation)</span>
+                        </button>
+                        <a href="assets/WeddingInvitation_Hari_Diya.pdf" download="WeddingInvitation_Hari_Diya.pdf" class="btn btn-outline-gold">
+                            <span>Invitation (PDF)</span>
+                        </a>
+                        <button id="inlineDownloadLetterBtn" class="btn btn-outline-gold" type="button">
+                            <span>Letter (PNG)</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
         <!-- Footer -->
         <footer class="footer">
             <div class="footer-logo">H & D</div>
-            <div class="footer-invitation-cta">
-                <button id="openPassModalBtn" class="btn btn-outline-gold" type="button">View &amp; Download Invitation</button>
-            </div>
             <p class="footer-with-love">"With Love"<br>Hari and Diya</p>
         </footer>
 

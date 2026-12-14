@@ -1223,8 +1223,15 @@ document.addEventListener("DOMContentLoaded", () => {
                 }
             }
 
-            // Unlock the rest of the website and redirect to the top (#home)
+            // Populate inline Letter & Invitation section
+            const inlineGuestName = document.getElementById("inlineGuestName");
+            const inlineLetterBody = document.getElementById("inlineLetterBody");
+            if (inlineGuestName) inlineGuestName.textContent = nameVal;
+            if (inlineLetterBody && letterBodyText) inlineLetterBody.textContent = letterBodyText.textContent;
+
+            // Unlock the rest of the website, hide RSVP, and redirect to the top
             document.body.classList.remove("rsvp-gate-active");
+            document.body.classList.add("rsvp-submitted");
             window.scrollTo({ top: 0, behavior: "smooth" });
             if (typeof showLiveToast === "function") {
                 showLiveToast("✨ Seat saved! Welcome to Hari & Diya's Wedding Website.");
@@ -1234,6 +1241,19 @@ document.addEventListener("DOMContentLoaded", () => {
             submitBtn.disabled = false;
             btnText.textContent = "Submit RSVP ✉️";
             spinner.classList.add("hidden");
+        });
+    }
+
+    const inlineDownloadBothBtn = document.getElementById("inlineDownloadBothBtn");
+    const inlineDownloadLetterBtn = document.getElementById("inlineDownloadLetterBtn");
+    if (inlineDownloadBothBtn) {
+        inlineDownloadBothBtn.addEventListener("click", () => {
+            if (downloadBothBtn) downloadBothBtn.click();
+        });
+    }
+    if (inlineDownloadLetterBtn) {
+        inlineDownloadLetterBtn.addEventListener("click", () => {
+            if (downloadPassBtn) downloadPassBtn.click();
         });
     }
 
