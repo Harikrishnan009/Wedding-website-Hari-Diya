@@ -3655,26 +3655,43 @@ body.rsvp-gate-active .rsvp-gate-hint {
     margin: 1rem 0 1.25rem;
 }
 
-/* RSVP Gate: Show only RSVP section after opening invitation until submitted */
+/* RSVP Gate: Show blurred website behind RSVP overlay until submitted */
 body.rsvp-gate-active .navbar,
 body.rsvp-gate-active #hero,
-body.rsvp-gate-active #home,
 body.rsvp-gate-active #story,
 body.rsvp-gate-active #gallery,
 body.rsvp-gate-active #countdown,
 body.rsvp-gate-active #venue,
-body.rsvp-gate-active #events,
 body.rsvp-gate-active .footer {
-    display: none !important;
+    filter: blur(8px);
+    opacity: 0.65;
+    pointer-events: none;
+    user-select: none;
+    transition: filter 0.6s ease, opacity 0.6s ease;
 }
 
 body.rsvp-gate-active #rsvp {
-    min-height: 100vh;
+    position: fixed;
+    inset: 0;
+    z-index: 950;
+    overflow-y: auto;
+    background: rgba(15, 22, 18, 0.52);
+    backdrop-filter: blur(4px);
     display: flex;
-    align-items: center;
+    align-items: flex-start;
     justify-content: center;
-    padding-top: 2rem;
-    padding-bottom: 2rem;
+    padding: 2rem 1rem 6.5rem;
+}
+
+body.rsvp-gate-active #rsvp .rsvp-wrapper {
+    width: 100%;
+    max-width: 620px;
+    margin: auto;
+    background: rgba(20, 28, 23, 0.94);
+    border: 1px solid rgba(212, 175, 55, 0.35);
+    border-radius: 18px;
+    padding: 2rem 1.5rem;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
 }
 
 /* Hide RSVP after submission and show inline Letter & Invitation section */
