@@ -3721,8 +3721,8 @@ body.rsvp-submitted .nav-rsvp-btn {
 
 @media (max-width: 768px) {
     .music-player-widget {
-        flex-direction: column-reverse;
-        align-items: flex-start;
+        flex-direction: column;
+        align-items: flex-end;
         gap: 0.35rem;
     }
 
