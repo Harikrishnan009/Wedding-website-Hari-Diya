@@ -178,6 +178,9 @@ document.addEventListener("DOMContentLoaded", () => {
             if (isOpened) return;
             isOpened = true;
 
+            // Gate the rest of the website behind RSVP until submitted
+            document.body.classList.add("rsvp-gate-active");
+
             // 1. Play Background Music immediately on user click
             playBackgroundMusic();
 
@@ -1220,7 +1223,8 @@ document.addEventListener("DOMContentLoaded", () => {
                 }
             }
 
-            // Reveal Modal smoothly
+            // Reveal Modal smoothly and unlock the rest of the website
+            document.body.classList.remove("rsvp-gate-active");
             if (passModal) {
                 passModal.classList.remove("hidden");
                 passModal.classList.add("active");
@@ -1238,6 +1242,7 @@ document.addEventListener("DOMContentLoaded", () => {
         if (passModal) {
             passModal.classList.remove("active");
             passModal.classList.add("hidden");
+            window.scrollTo({ top: 0, behavior: "smooth" });
         }
     };
 
