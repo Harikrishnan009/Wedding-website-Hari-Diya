@@ -3715,6 +3715,10 @@ body.rsvp-submitted #inlineDownloadLetterBtn {
     display: inline-flex;
 }
 
+body.rsvp-submitted #rsvpPromptBtn {
+    display: none;
+}
+
 /* Hide RSVP after submission and show inline Letter & Invitation section */
 body.rsvp-gate-active #invitationSection {
     display: none !important;
