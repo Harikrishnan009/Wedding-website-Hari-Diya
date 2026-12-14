@@ -1,27 +1,32 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Hari & Diya — Wedding Reception</title>
     <!-- SEO Meta Tags -->
-    <meta name="description" content="Celebrate the wedding reception of Hari and Diya on January 24th, 2027. Read their story, view their moments, and RSVP to their special day.">
-    
+    <meta name="description"
+        content="Celebrate the wedding reception of Hari and Diya on January 24th, 2027. Read their story, view their moments, and RSVP to their special day.">
+
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Montserrat:wght@200;300;400;500;600&family=Alex+Brush&display=swap" rel="stylesheet">
-    
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Montserrat:wght@200;300;400;500;600&family=Alex+Brush&display=swap"
+        rel="stylesheet">
+
     <!-- GSAP (loaded in head so animation runs on DOMContentLoaded) -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
     <!-- QRCode.js and Canvas Confetti -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
-    
+
     <!-- Stylesheet -->
     <link rel="stylesheet" href="styles.css">
 </head>
+
 <body class="dark-mode">
 
     <!-- Starting Animation Overlay (Minimal Invitation Opening Screen) -->
@@ -61,7 +66,8 @@
 
             <!-- CTA -->
             <div class="invitation-open-action">
-                <button id="openInvitationBtn" class="open-invitation-btn" aria-label="Open Wedding Invitation and start music">
+                <button id="openInvitationBtn" class="open-invitation-btn"
+                    aria-label="Open Wedding Invitation and start music">
                     <span class="btn-glow-aura"></span>
                     <span class="btn-main-title">Open Invitation</span>
                 </button>
@@ -74,7 +80,7 @@
 
     <!-- Main Content Container -->
     <main id="main-content">
-        
+
         <!-- Navigation Menu -->
         <nav class="navbar">
             <div class="nav-logo">H & D</div>
@@ -101,8 +107,10 @@
             </div>
             <a href="#story" class="scroll-indicator" id="scrollIndicator" aria-label="Scroll down">
                 <span class="scroll-text">Scroll to continue</span>
-                <svg class="scroll-arrow" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <path d="M12 5V19M12 19L5 12M12 19L19 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                <svg class="scroll-arrow" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12 5V19M12 19L5 12M12 19L19 12" stroke="currentColor" stroke-width="1.5"
+                        stroke-linecap="round" stroke-linejoin="round" />
                 </svg>
             </a>
         </section>
@@ -121,24 +129,37 @@
                     <div class="story-text-container">
                         <div class="story-card" id="story1">
                             <h3 class="story-date">How We Met</h3>
-                            <p>It started with a simple glance, a shared smile, and a spark that set our souls on fire. Two individual paths crossing at just the right time, weaving into a single, beautiful journey. What felt like a coincidental meeting soon revealed itself to be a pre-destined union, an answered prayer in the quiet moments of 11:11.</p>
+                            <p>It started with a simple glance, a shared smile, and a spark that set our souls on fire.
+                                Two individual paths crossing at just the right time, weaving into a single, beautiful
+                                journey. What felt like a coincidental meeting soon revealed itself to be a pre-destined
+                                union, an answered prayer in the quiet moments of 11:11.</p>
                         </div>
                         <div class="story-card" id="story2">
                             <h3 class="story-date">The Proposal</h3>
-                            <p>Under a canopy of stars, with whispers of promises and eyes filled with tears of joy, we chose forever. It wasn't just a question; it was the alignment of our hopes, dreams, and futures. A commitment to hold hands through life's storms and dance together in its sunshine.</p>
+                            <p>Under a canopy of stars, with whispers of promises and eyes filled with tears of joy, we
+                                chose forever. It wasn't just a question; it was the alignment of our hopes, dreams, and
+                                futures. A commitment to hold hands through life's storms and dance together in its
+                                sunshine.</p>
                         </div>
                         <div class="story-card" id="story3">
                             <h3 class="story-date">Our Forever</h3>
-                            <p>Now, we stand at the threshold of a new beginning, ready to say "I do" in the presence of those we hold dear. Our wedding day is not just the celebration of a date on the calendar, but the continuation of our story—a story written in love, sealed with trust, and nurtured by friendship.</p>
+                            <p>Now, we stand at the threshold of a new beginning, ready to say "I do" in the presence of
+                                those we hold dear. Our wedding day is not just the celebration of a date on the
+                                calendar, but the continuation of our story—a story written in love, sealed with trust,
+                                and nurtured by friendship.</p>
                         </div>
                     </div>
                     <div class="story-image-container">
                         <div class="artistic-frame frame-left">
-                            <img src="assets/preweddingphotos/DSC03339.webp" alt="Hari and Diya in Traditional Saree and Kurta - Love in Bloom" class="story-img" id="storyImg1">
+                            <img src="assets/preweddingphotos/DSC03339.webp"
+                                alt="Hari and Diya in Traditional Saree and Kurta - Love in Bloom" class="story-img"
+                                id="storyImg1">
                             <div class="frame-label">Love in Bloom</div>
                         </div>
                         <div class="artistic-frame frame-right">
-                            <img src="assets/preweddingphotos/DSC03455.webp" alt="Hari and Diya in Traditional Saree and Kurta - Hand in Hand" class="story-img" id="storyImg2">
+                            <img src="assets/preweddingphotos/DSC03455.webp"
+                                alt="Hari and Diya in Traditional Saree and Kurta - Hand in Hand" class="story-img"
+                                id="storyImg2">
                             <div class="frame-label">Hand in Hand</div>
                         </div>
                     </div>
@@ -155,9 +176,10 @@
                     <div class="divider">
                         <span class="leaf-icon">✿</span>
                     </div>
-                    <p class="gallery-lead-quote">"In every glance, an eternity; in every smile, our answered prayer."</p>
+                    <p class="gallery-lead-quote">"In every glance, an eternity; in every smile, our answered prayer."
+                    </p>
                 </div>
-                
+
                 <!-- View Mode 1: Editorial Lookbook Mosaic (Asymmetric Curated Story) -->
                 <div class="gallery-view-container active-view" id="galleryShowcaseView">
                     <div class="editorial-lookbook-grid">
@@ -166,10 +188,13 @@
                             <div class="card-gold-corner corner-tl"></div>
                             <div class="card-gold-corner corner-br"></div>
                             <div class="card-media-wrapper">
-                                <img src="assets/preweddingphotos/DSC03717.webp" alt="Living With You Is Pure Bliss - Hari and Diya in Traditional Kurta and Green Silk Saree" class="gallery-photo" loading="lazy">
+                                <img src="assets/preweddingphotos/DSC03717.webp"
+                                    alt="Living With You Is Pure Bliss - Hari and Diya in Traditional Kurta and Green Silk Saree"
+                                    class="gallery-photo" loading="lazy">
                                 <div class="card-hover-overlay">
                                     <button class="card-zoom-btn" aria-label="Open fullscreen view">
-                                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                                            stroke="currentColor" stroke-width="2">
                                             <circle cx="11" cy="11" r="8"></circle>
                                             <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
                                             <line x1="11" y1="8" x2="11" y2="14"></line>
@@ -187,7 +212,8 @@
                                     </button>
                                 </div>
                                 <h3 class="photo-title">Living With You Is Pure Bliss</h3>
-                                <p class="photo-desc">Wrapped in the timeless grace of our traditional attire, sharing genuine laughter and boundless warmth beside the vintage wooden window.</p>
+                                <p class="photo-desc">Wrapped in the timeless grace of our traditional attire, sharing
+                                    genuine laughter and boundless warmth beside the vintage wooden window.</p>
                                 <div class="card-meta">
                                     <span class="meta-tag">Heritage & Grace</span>
                                     <span class="meta-date">Our 11:11 Wish</span>
@@ -200,13 +226,17 @@
                         <!-- Photo 3: Whispers of the Breeze -->
 
                         <!-- Photo 4: Elegance & Tradition -->
-                        <article class="gallery-card card-royal-heritage" data-index="1" data-category="heritage" id="galItem4">
+                        <article class="gallery-card card-royal-heritage" data-index="1" data-category="heritage"
+                            id="galItem4">
                             <div class="royal-inner-border"></div>
                             <div class="card-media-wrapper">
-                                <img src="assets/preweddingphotos/DSC03339.webp" alt="The Softness of Your Gaze - Hari gently cupping Diya's cheek by terracotta roof" class="gallery-photo" loading="lazy">
+                                <img src="assets/preweddingphotos/DSC03339.webp"
+                                    alt="The Softness of Your Gaze - Hari gently cupping Diya's cheek by terracotta roof"
+                                    class="gallery-photo" loading="lazy">
                                 <div class="card-hover-overlay">
                                     <button class="card-zoom-btn" aria-label="Open fullscreen view">
-                                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                                            stroke="currentColor" stroke-width="2">
                                             <circle cx="11" cy="11" r="8"></circle>
                                             <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
                                             <line x1="11" y1="8" x2="11" y2="14"></line>
@@ -223,7 +253,8 @@
                                         <span class="heart-count">136</span>
                                     </button>
                                 </div>
-                                <p class="photo-desc">Standing beneath the sun-drenched terracotta eaves, where a gentle touch on the cheek and an affectionate glance say everything.</p>
+                                <p class="photo-desc">Standing beneath the sun-drenched terracotta eaves, where a gentle
+                                    touch on the cheek and an affectionate glance say everything.</p>
                                 <div class="card-meta">
                                     <span class="meta-tag">Heritage & Grace</span>
                                     <span class="meta-date">Sacred Stillness</span>
@@ -236,12 +267,16 @@
                         <!-- Photo 6: Sunlit Promenade -->
 
                         <!-- Photo 7: A Promise in Every Touch -->
-                        <article class="gallery-card card-banner-macro" data-index="2" data-category="nature" id="galItem7">
+                        <article class="gallery-card card-banner-macro" data-index="2" data-category="nature"
+                            id="galItem7">
                             <div class="card-media-wrapper">
-                                <img src="assets/preweddingphotos/DSC03871.webp" alt="Calm Waters and Quiet Love - Hari holding Diya in joyful embrace by the peaceful lakeside" class="gallery-photo" loading="lazy">
+                                <img src="assets/preweddingphotos/DSC03871.webp"
+                                    alt="Calm Waters and Quiet Love - Hari holding Diya in joyful embrace by the peaceful lakeside"
+                                    class="gallery-photo" loading="lazy">
                                 <div class="card-hover-overlay">
                                     <button class="card-zoom-btn" aria-label="Open fullscreen view">
-                                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                                            stroke="currentColor" stroke-width="2">
                                             <circle cx="11" cy="11" r="8"></circle>
                                             <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
                                             <line x1="11" y1="8" x2="11" y2="14"></line>
@@ -258,7 +293,8 @@
                                         <span class="heart-count">158</span>
                                     </button>
                                 </div>
-                                <p class="photo-desc">Embraced above the tranquil expanse of the lake, sharing joyful laughter and finding our favorite place in the quiet comfort of each other.</p>
+                                <p class="photo-desc">Embraced above the tranquil expanse of the lake, sharing joyful
+                                    laughter and finding our favorite place in the quiet comfort of each other.</p>
                                 <div class="card-meta">
                                     <span class="meta-tag">Nature & Shores</span>
                                     <span class="meta-date">Peaceful Horizons</span>
@@ -275,13 +311,17 @@
                         <!-- Photo 11: Timeless Embrace -->
 
                         <!-- Photo 12: Shared Secrets & Smiles -->
-                        <article class="gallery-card card-polaroid tilt-left" data-index="3" data-category="heritage" id="galItem12">
+                        <article class="gallery-card card-polaroid tilt-left" data-index="3" data-category="heritage"
+                            id="galItem12">
                             <div class="washi-tape tape-gold"></div>
                             <div class="card-media-wrapper">
-                                <img src="assets/preweddingphotos/DSC03455.webp" alt="A Gentle Dance of Joy - Hari raising Diya's hand in graceful dance step" class="gallery-photo" loading="lazy">
+                                <img src="assets/preweddingphotos/DSC03455.webp"
+                                    alt="A Gentle Dance of Joy - Hari raising Diya's hand in graceful dance step"
+                                    class="gallery-photo" loading="lazy">
                                 <div class="card-hover-overlay">
                                     <button class="card-zoom-btn" aria-label="Open fullscreen view">
-                                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                                            stroke="currentColor" stroke-width="2">
                                             <circle cx="11" cy="11" r="8"></circle>
                                             <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
                                             <line x1="11" y1="8" x2="11" y2="14"></line>
@@ -298,7 +338,8 @@
                                         <span class="heart-count">95</span>
                                     </button>
                                 </div>
-                                <p class="photo-desc">With hands joined in a gentle dance step, honoring our traditions with effortless smiles and playful grace.</p>
+                                <p class="photo-desc">With hands joined in a gentle dance step, honoring our traditions
+                                    with effortless smiles and playful grace.</p>
                                 <div class="card-meta">
                                     <span class="meta-tag">Heritage & Grace</span>
                                     <span class="meta-date">Graceful Rhythm</span>
@@ -309,7 +350,8 @@
                         <!-- Photo 5: Lifted by Love -->
                         <article class="shoot-card lookbook-item" data-category="western">
                             <div class="card-image-wrapper">
-                                <img src="assets/preweddingphotos/custom_lift.webp" alt="Hari and Diya enjoying a lakeside picnic" loading="lazy">
+                                <img src="assets/preweddingphotos/custom_lift.webp"
+                                    alt="Hari and Diya enjoying a lakeside picnic" loading="lazy">
                                 <div class="card-hover-overlay">
                                     <button class="view-photo-btn" data-index="4" aria-label="View photo">
                                         <span>View Moment</span>
@@ -324,7 +366,8 @@
                                         <span class="heart-count">98</span>
                                     </button>
                                 </div>
-                                <p class="photo-desc">Above the quiet waters and misty hills, held close in a moment of pure joy.</p>
+                                <p class="photo-desc">Above the quiet waters and misty hills, held close in a moment of
+                                    pure joy.</p>
                                 <div class="card-meta">
                                     <span class="meta-tag">Lakeside Romance</span>
                                     <span class="meta-date">Pure Joy</span>
@@ -360,7 +403,7 @@
                 <p class="countdown-subtitle">Save The Date</p>
                 <h2 class="countdown-title">Until we say I do</h2>
                 <p class="wedding-date-text">January 24th, 2027</p>
-                
+
                 <div class="timer-display" id="timer">
                     <div class="timer-block">
                         <span class="number" id="days">00</span>
@@ -395,13 +438,17 @@
                         <span class="leaf-icon">✿</span>
                     </div>
                 </div>
-                
+
                 <div class="venue-layout">
                     <div class="venue-card">
                         <div class="venue-icon">
-                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                <path d="M12 21C16 16.8 19 13.22 19 9.5C19 5.35786 15.6421 2 12 2C8.35786 2 5 5.35786 5 9.5C5 13.22 8 16.8 12 21Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-                                <circle cx="12" cy="9.5" r="3" stroke="currentColor" stroke-width="1.5"/>
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M12 21C16 16.8 19 13.22 19 9.5C19 5.35786 15.6421 2 12 2C8.35786 2 5 5.35786 5 9.5C5 13.22 8 16.8 12 21Z"
+                                    stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                                <circle cx="12" cy="9.5" r="3" stroke="currentColor" stroke-width="1.5" />
                             </svg>
                         </div>
                         <h3>Mohamed Bagh</h3>
@@ -412,15 +459,18 @@
                             Manjakulam Rd, Valakkad,<br>
                             Palakkad, Kerala 678014
                         </p>
-                        
-                        <a href="https://www.google.com/maps/search/?api=1&query=Mohamed+Bagh+Opp+The+Elegant+Public+School+Sulaiman+Sahib+Road+Manjakulam+Palakkad" target="_blank" rel="noopener noreferrer" class="btn btn-gold btn-map">
+
+                        <a href="https://www.google.com/maps/search/?api=1&query=Mohamed+Bagh+Opp+The+Elegant+Public+School+Sulaiman+Sahib+Road+Manjakulam+Palakkad"
+                            target="_blank" rel="noopener noreferrer" class="btn btn-gold btn-map">
                             <span>Google Map</span>
-                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                <path d="M5 12H19M19 12L12 5M19 12L12 19" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path d="M5 12H19M19 12L12 5M19 12L12 19" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round" />
                             </svg>
                         </a>
                     </div>
-                    
+
                     <div class="venue-details-card">
                         <h3>Event Details</h3>
                         <div class="detail-item">
@@ -433,7 +483,8 @@
                         </div>
                         <div class="detail-item">
                             <span class="detail-label">Reception Evening</span>
-                            <span class="detail-value">Come celebrate an evening of music, dinner & starlit joy with us — your presence means the world to us!</span>
+                            <span class="detail-value">Come celebrate an evening of music, dinner & starlit joy with us
+                                — your presence means the world to us!</span>
                         </div>
                         <div class="detail-item">
                             <span class="detail-label">Attire</span>
@@ -449,24 +500,28 @@
             <div class="container">
                 <div class="rsvp-wrapper">
                     <div class="section-header">
-                        <p class="rsvp-gate-hint">Our celebration wouldn't be complete without you&mdash;save your seat below, and step into our story.</p>
+                        <p class="rsvp-gate-hint">Our celebration wouldn't be complete without you&mdash;save your seat
+                            below, and step into our story.</p>
                         <p class="subtitle">Be Our Guest</p>
                         <h2 class="section-title">Save Your Seat</h2>
                         <div class="divider">
                             <span class="leaf-icon">✿</span>
                         </div>
-                        <p class="rsvp-helper-text">Kindly respond to let us know if you'll be joining us on our special evening!</p>
+                        <p class="rsvp-helper-text">Kindly respond to let us know if you'll be joining us on our special
+                            evening!</p>
                     </div>
-                    
+
                     <form id="rsvpForm" class="rsvp-form">
                         <div class="form-row">
                             <div class="form-group">
                                 <label for="guestName">Full Name</label>
-                                <input type="text" id="guestName" name="name" placeholder="E.g., Harikrishnan S" required>
+                                <input type="text" id="guestName" name="name" placeholder="E.g., Harikrishnan S"
+                                    required>
                             </div>
                             <div class="form-group">
                                 <label for="guestEmail">Email Address</label>
-                                <input type="email" id="guestEmail" name="email" placeholder="E.g., name@example.com" required>
+                                <input type="email" id="guestEmail" name="email" placeholder="E.g., name@example.com"
+                                    required>
                             </div>
                         </div>
                         <div class="form-row">
@@ -489,19 +544,20 @@
                                 </select>
                             </div>
                         </div>
-                        
+
                         <div class="form-row">
                             <div class="form-group">
                                 <label for="guestMessage">Warm Wishes or Special Notes</label>
-                                <textarea id="guestMessage" name="message" rows="3" placeholder="Any dietary requirements or warm wishes for us..."></textarea>
+                                <textarea id="guestMessage" name="message" rows="3"
+                                    placeholder="Any dietary requirements or warm wishes for us..."></textarea>
                             </div>
                         </div>
-                        
+
                         <button type="submit" class="btn btn-sage rsvp-submit" id="submitBtn">
                             <span class="btn-text">Save My Seat ✉️</span>
                             <span class="spinner hidden"></span>
                         </button>
-                        
+
                         <div id="formFeedback" class="form-feedback hidden"></div>
                     </form>
 
@@ -510,7 +566,8 @@
         </section>
 
         <!-- Luxury Prewedding Photo Lightbox Modal -->
-        <div id="photoLightboxModal" class="lightbox-modal hidden" aria-hidden="true" role="dialog" aria-label="Photo Lightbox">
+        <div id="photoLightboxModal" class="lightbox-modal hidden" aria-hidden="true" role="dialog"
+            aria-label="Photo Lightbox">
             <div class="lightbox-backdrop" id="lightboxBackdrop"></div>
             <div class="lightbox-dialog">
                 <button class="lightbox-close-btn" id="lightboxCloseBtn" aria-label="Close Lightbox">
@@ -542,7 +599,7 @@
                             <span class="lightbox-badge" id="lightboxBadge">Heritage & Grace</span>
                             <span class="lightbox-counter" id="lightboxCounter">01 / 10</span>
                         </div>
-                        
+
                         <div class="lightbox-tamil" id="lightboxTamil"></div>
                         <h3 class="lightbox-title" id="lightboxTitle"></h3>
                         <p class="lightbox-desc" id="lightboxDesc"></p>
@@ -588,9 +645,11 @@
                             <span class="letter-date">January 24th, 2027</span>
                         </div>
                         <h3 class="letter-greeting">Dear <span id="passGuestName">Guest</span>,</h3>
-                        
+
                         <p class="letter-body" id="letterBodyText">
-                            We are so incredibly thrilled that you will be joining us to celebrate our wedding reception. Your presence means the world to us, and we can't wait to share this magical evening with you!
+                            We are so incredibly thrilled that you will be joining us to celebrate our wedding
+                            reception. Your presence means the world to us, and we can't wait to share this magical
+                            evening with you!
                         </p>
 
                         <div class="letter-sign-off">
@@ -601,19 +660,22 @@
                 </div>
 
                 <div class="invitation-pdf-preview">
-                    <img src="assets/WeddingInvitation_Hari_Diya_preview.webp" alt="Original Wedding Invitation" class="invitation-pdf-img">
+                    <img src="assets/WeddingInvitation_Hari_Diya_preview.webp" alt="Original Wedding Invitation"
+                        class="invitation-pdf-img">
                 </div>
 
                 <div class="pass-actions">
                     <button id="downloadBothBtn" class="btn btn-gold">
-                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
-                            <polyline points="7 10 12 15 17 10"/>
-                            <line x1="12" y1="15" x2="12" y2="3"/>
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                            <polyline points="7 10 12 15 17 10" />
+                            <line x1="12" y1="15" x2="12" y2="3" />
                         </svg>
                         <span>Download Both (Letter & Invitation)</span>
                     </button>
-                    <a href="assets/WeddingInvitation_Hari_Diya.pdf" download="WeddingInvitation_Hari_Diya.pdf" id="downloadPdfBtn" class="btn btn-outline-gold">
+                    <a href="assets/WeddingInvitation_Hari_Diya.pdf" download="WeddingInvitation_Hari_Diya.pdf"
+                        id="downloadPdfBtn" class="btn btn-outline-gold">
                         <span>Invitation (PDF)</span>
                     </a>
                     <button id="downloadPassBtn" class="btn btn-outline-gold">
@@ -641,7 +703,9 @@
                             </div>
                             <h3 class="letter-greeting">Dear <span id="inlineGuestName">Guest</span>,</h3>
                             <p class="letter-body" id="inlineLetterBody">
-                                We are so incredibly thrilled that you will be joining us to celebrate our wedding reception. Your presence means the world to us, and we can't wait to share this magical evening with you!
+                                We are so incredibly thrilled that you will be joining us to celebrate our wedding
+                                reception. Your presence means the world to us, and we can't wait to share this magical
+                                evening with you!
                             </p>
                             <div class="letter-sign-off">
                                 <p>With all our love,</p>
@@ -651,14 +715,16 @@
                     </div>
 
                     <div class="invitation-pdf-preview">
-                        <img src="assets/WeddingInvitation_Hari_Diya_preview.webp" alt="Original Wedding Invitation" class="invitation-pdf-img">
+                        <img src="assets/WeddingInvitation_Hari_Diya_preview.webp" alt="Original Wedding Invitation"
+                            class="invitation-pdf-img">
                     </div>
 
                     <div class="pass-actions">
                         <button id="inlineDownloadBothBtn" class="btn btn-gold" type="button">
                             <span>Download Both (Letter &amp; Invitation)</span>
                         </button>
-                        <a href="assets/WeddingInvitation_Hari_Diya.pdf" download="WeddingInvitation_Hari_Diya.pdf" class="btn btn-outline-gold">
+                        <a href="assets/WeddingInvitation_Hari_Diya.pdf" download="WeddingInvitation_Hari_Diya.pdf"
+                            class="btn btn-outline-gold">
                             <span>Invitation (PDF)</span>
                         </a>
                         <button id="inlineDownloadLetterBtn" class="btn btn-outline-gold" type="button">
@@ -680,12 +746,14 @@
             <audio id="bgMusic" loop preload="auto">
                 <source src="assets/walk_of_the_bride.mp3" type="audio/mpeg">
             </audio>
-            <select id="musicTrackSelect" class="music-track-select" aria-label="Select background music" title="Choose Music">
+            <select id="musicTrackSelect" class="music-track-select" aria-label="Select background music"
+                title="Choose Music">
                 <option value="assets/walk_of_the_bride.mp3" data-start="52" selected>Walk of the Bride</option>
                 <option value="assets/senjudare.mp3" data-start="20">Senjudare</option>
                 <option value="assets/the_rose_instrumental.mp3" data-start="0">The Rose</option>
             </select>
-            <button id="musicToggle" class="music-toggle-btn" aria-label="Toggle background music" title="Play / Pause Senjudare (From 'Om' by Sai Abhyankar)">
+            <button id="musicToggle" class="music-toggle-btn" aria-label="Toggle background music"
+                title="Play / Pause Senjudare (From 'Om' by Sai Abhyankar)">
                 <div class="music-icon-box">
                     <svg class="icon-play" width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
                         <polygon points="5 3 19 12 5 21 5 3"></polygon>
@@ -751,13 +819,16 @@
                     </div>
                 </div>
             </div>
-            <button id="paletteToggle" class="palette-toggle-btn" aria-label="Explore color palettes" title="Explore Color Palettes">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <circle cx="13.5" cy="6.5" r=".5" fill="currentColor"/>
-                    <circle cx="17.5" cy="10.5" r=".5" fill="currentColor"/>
-                    <circle cx="8.5" cy="7.5" r=".5" fill="currentColor"/>
-                    <circle cx="6.5" cy="12.5" r=".5" fill="currentColor"/>
-                    <path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.92 0 1.7-.75 1.7-1.68 0-.44-.17-.86-.44-1.18-.28-.32-.45-.75-.45-1.22 0-1.02.83-1.85 1.85-1.85H17c2.76 0 5-2.24 5-5 0-4.97-4.5-9-10-9z"/>
+            <button id="paletteToggle" class="palette-toggle-btn" aria-label="Explore color palettes"
+                title="Explore Color Palettes">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="13.5" cy="6.5" r=".5" fill="currentColor" />
+                    <circle cx="17.5" cy="10.5" r=".5" fill="currentColor" />
+                    <circle cx="8.5" cy="7.5" r=".5" fill="currentColor" />
+                    <circle cx="6.5" cy="12.5" r=".5" fill="currentColor" />
+                    <path
+                        d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.92 0 1.7-.75 1.7-1.68 0-.44-.17-.86-.44-1.18-.28-.32-.45-.75-.45-1.22 0-1.02.83-1.85 1.85-1.85H17c2.76 0 5-2.24 5-5 0-4.97-4.5-9-10-9z" />
                 </svg>
                 <span>Themes</span>
             </button>
@@ -765,7 +836,8 @@
 
         <!-- Floating Live Reaction Love Button (Instagram-Style Tap to Shower Hearts) -->
         <div id="floatingLiveLoveWidget" class="floating-live-love-widget">
-            <button id="floatingLiveHeartBtn" class="floating-live-heart-btn" aria-label="Send live love reaction" title="Tap to send live love ❤️">
+            <button id="floatingLiveHeartBtn" class="floating-live-heart-btn" aria-label="Send live love reaction"
+                title="Tap to send live love ❤️">
                 <span class="live-pulse-ring"></span>
                 <span class="floating-heart-icon">❤️</span>
                 <span class="live-heart-text">Love</span>
@@ -784,4 +856,5 @@
     <!-- Script -->
     <script src="script.js"></script>
 </body>
+
 </html>
