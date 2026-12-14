@@ -3715,7 +3715,20 @@ body.rsvp-submitted #inlineDownloadLetterBtn {
     display: inline-flex;
 }
 
-body.rsvp-submitted #rsvpPromptBtn {
+.rsvp-prompt-box {
+    width: 100%;
+    text-align: center;
+    margin-top: 0.75rem;
+}
+
+.rsvp-prompt-caption {
+    font-size: 0.9rem;
+    color: var(--color-text-muted);
+    margin-bottom: 0.65rem;
+    font-style: italic;
+}
+
+body.rsvp-submitted #rsvpPromptBox {
     display: none;
 }
 
