@@ -3694,6 +3694,15 @@ body.rsvp-gate-active #rsvp .rsvp-wrapper {
     box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
 }
 
+/* Hide Letter & Invitation section until RSVP is submitted */
+#invitationSection {
+    display: none;
+}
+
+body.rsvp-submitted #invitationSection {
+    display: block;
+}
+
 /* Hide RSVP after submission and show inline Letter & Invitation section */
 body.rsvp-gate-active #invitationSection {
     display: none !important;
