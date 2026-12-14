@@ -3720,9 +3720,14 @@ body.rsvp-submitted .nav-rsvp-btn {
 }
 
 @media (max-width: 768px) {
+    body.rsvp-gate-active #rsvp {
+        padding-bottom: 6.5rem;
+    }
+
     .music-player-widget {
         flex-direction: column;
-        align-items: flex-end;
+        align-items: flex-start;
+        left: 1rem;
         gap: 0.35rem;
     }
 
