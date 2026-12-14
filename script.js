@@ -78,7 +78,7 @@ document.addEventListener("DOMContentLoaded", () => {
     // ==========================================
     const bgMusic = document.getElementById("bgMusic");
     const musicTrackSelect = document.getElementById("musicTrackSelect");
-    let musicStartOffset = 0;
+    let musicStartOffset = 20;
 
     if (musicTrackSelect && bgMusic) {
         musicTrackSelect.addEventListener("change", () => {
