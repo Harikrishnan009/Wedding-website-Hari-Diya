@@ -3657,10 +3657,12 @@ body.rsvp-gate-active .rsvp-gate-hint {
 
 /* RSVP Gate: Show only RSVP section after opening invitation until submitted */
 body.rsvp-gate-active .navbar,
+body.rsvp-gate-active #hero,
 body.rsvp-gate-active #home,
 body.rsvp-gate-active #story,
 body.rsvp-gate-active #gallery,
 body.rsvp-gate-active #countdown,
+body.rsvp-gate-active #venue,
 body.rsvp-gate-active #events,
 body.rsvp-gate-active .footer {
     display: none !important;
