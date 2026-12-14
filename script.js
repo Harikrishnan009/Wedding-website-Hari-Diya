@@ -1223,17 +1223,25 @@ document.addEventListener("DOMContentLoaded", () => {
                 }
             }
 
-            // Reveal Modal smoothly and unlock the rest of the website
+            // Unlock the rest of the website and redirect to the top (#home)
             document.body.classList.remove("rsvp-gate-active");
-            if (passModal) {
-                passModal.classList.remove("hidden");
-                passModal.classList.add("active");
+            window.scrollTo({ top: 0, behavior: "smooth" });
+            if (typeof showLiveToast === "function") {
+                showLiveToast("✨ Seat saved! Welcome to Hari & Diya's Wedding Website.");
             }
 
             // Reset form button state
             submitBtn.disabled = false;
             btnText.textContent = "Submit RSVP ✉️";
             spinner.classList.add("hidden");
+        });
+    }
+
+    const openPassModalBtn = document.getElementById("openPassModalBtn");
+    if (openPassModalBtn && passModal) {
+        openPassModalBtn.addEventListener("click", () => {
+            passModal.classList.remove("hidden");
+            passModal.classList.add("active");
         });
     }
 
