@@ -194,9 +194,6 @@ document.addEventListener("DOMContentLoaded", () => {
             if (isOpened) return;
             isOpened = true;
 
-            // Gate the rest of the website behind RSVP until submitted
-            document.body.classList.add("rsvp-gate-active");
-
             // 1. Play Background Music immediately on user click
             playBackgroundMusic();
 
@@ -1245,12 +1242,14 @@ document.addEventListener("DOMContentLoaded", () => {
             if (inlineGuestName) inlineGuestName.textContent = nameVal;
             if (inlineLetterBody && letterBodyText) inlineLetterBody.textContent = letterBodyText.textContent;
 
-            // Unlock the rest of the website, hide RSVP, and redirect to the top
-            document.body.classList.remove("rsvp-gate-active");
+            // Hide RSVP and scroll smoothly to the inline Letter & Invitation section
             document.body.classList.add("rsvp-submitted");
-            window.scrollTo({ top: 0, behavior: "smooth" });
+            const invitationSection = document.getElementById("invitationSection");
+            if (invitationSection) {
+                invitationSection.scrollIntoView({ behavior: "smooth" });
+            }
             if (typeof showLiveToast === "function") {
-                showLiveToast("✨ Seat saved! Welcome to Hari & Diya's Wedding Website.");
+                showLiveToast("✨ Seat saved! Your letter & invitation are ready below.");
             }
 
             // Reset form button state
